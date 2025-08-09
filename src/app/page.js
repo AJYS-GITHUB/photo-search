@@ -33,6 +33,7 @@ export default async function Home(props) {
     {
       key: "attended",
       name: "Asistio",
+      align: "center",
       render: row => {
         return (<>
           {row.attended ?
